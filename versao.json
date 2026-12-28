@@ -1,13 +1,13 @@
 {
-  "versao": "1.11.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.11.0/BastiaoDaAurora-v1.11.0.apk",
-  "sha256": "4770fa0a82213c85a585e8c83716fb21a071b1d174753c3612e976268d89e018",
-  "titulo": "Fusão de Poderes",
+  "versao": "1.12.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.12.0/BastiaoDaAurora-v1.12.0.apk",
+  "sha256": "6aaa44395fe6e9e177290937b969dff37b2f4d1aadfde0944243089453341136",
+  "titulo": "Cerco e Bestiário",
   "novidades": [
-    "Cada poder tem um par. Leve os dois, evolua o dano de cada um 10 vezes na batalha e eles se fundem",
-    "São 5 fusões: Buraco Ardente, Tempestade Glacial, Coroa Solar, Muralha em Chamas e Guarda Rúnica",
-    "Na batalha, a aba Poderes mostra quanto falta para fundir. No Bastião, cada poder mostra o seu par",
-    "\"Montar sozinho\" agora escolhe os poderes em pares",
-    "Cópia diária: o jogo guarda o seu progresso na pasta Documentos do celular, uma cópia por dia, as 7 mais novas"
+    "Cerco: no sábado e no domingo, cinco minutos de horda gigante valendo baús, Gemas e um visual",
+    "Bestiário, na Coleção: uma página por criatura, com o ponto fraco e bônus para sempre conforme as quedas",
+    "Pontos fracos: o elemento certo causa 25% mais dano",
+    "Passe do Bastião, no Quadro de Missões: 30 dias, 30 prêmios, tudo de graça",
+    "15 visuais para o Bastião: muralhas, flechas e efeitos. Troque em Bastião, Postos"
   ]
 }
