@@ -1,13 +1,13 @@
 {
-  "versao": "1.6.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.6.0/BastiaoDaAurora-v1.6.0.apk",
-  "sha256": "c6481055ee7b3bdf6cf1457397c6d72b853929ea48bb730f676e9e0885a2daf9",
-  "titulo": "Pântano Velado",
+  "versao": "1.7.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.7.0/BastiaoDaAurora-v1.7.0.apk",
+  "sha256": "3ba8ff5327ac0648a130a56872c3398dec8b09c4bc02319cf7a2cbb15232dd5e",
+  "titulo": "Abismo Infinito",
   "novidades": [
-    "Mundo 5: na névoa, os inimigos só aparecem de perto",
-    "Hidra do Lodo: três cabeças, três barras de vida, e elas renascem",
-    "Poder novo: Cavaleiros do Reino, que saem dos portões para lutar",
-    "O Xamã cura os outros e o Detonador explode na muralha",
-    "Quatro relíquias, uma bênção e música novas"
+    "Andares sem fim: a cada chefe, um pacto dá uma bênção e uma mutação que se acumulam",
+    "Uma regra nova por semana, com Gemas e Poeira Estelar a cada 10 andares",
+    "Três Guardiões: Selene, a Guardiã da Lua; Brakka, a Engenheira; Nox, o Caçador de Tesouros",
+    "Recordes no Abismo dão quatro relíquias e novas cores para o Bastião",
+    "Aldric e Lyra ficaram mais fortes"
   ]
 }
