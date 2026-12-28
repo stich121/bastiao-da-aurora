@@ -1,14 +1,14 @@
 {
-  "versao": "1.18.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.18.0/BastiaoDaAurora-v1.18.0.apk",
-  "sha256": "2a30a38f56e39f9872456bbd554340f55765a8a91c9bf5d10c776d0cba5a9af9",
-  "titulo": "Luz e Rastros",
+  "versao": "1.19.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.19.0/BastiaoDaAurora-v1.19.0.apk",
+  "sha256": "90d286ed596dad2fd8085e4aa518f1fe7cc28ac457a30c9da1724d642424b73c",
+  "titulo": "Reino Arejado",
   "novidades": [
-    "Os inimigos marcam o chão: pegadas na neve, na areia e na cinza, respingos na água e capim amassado",
-    "As sombras giram com o sol: compridas de manhã e à tarde, curtas ao meio-dia",
-    "Sombras de nuvens passam pelo mapa, e as poças refletem o céu, com estrelas à noite",
-    "Bandeiras ao vento nas torres e janelas que se acendem à noite",
-    "Os arqueiros comemoram quando um chefe cai",
-    "Uma luz sobe pelas torres quando você compra uma melhoria, na cor da categoria"
+    "O mapa do Reino ganhou mais espaço, e o nível do Bastião virou um selo ao lado do cristal",
+    "Um objetivo por vez na tela: toque na faixa para ver todos",
+    "Avisos que dizem o que são: número para o que há a fazer, baú para prêmio pronto",
+    "A trilha de ondas mostra o próximo chefe e o que você vai liberar",
+    "O botão Auto acende quando está ligado, e cada conjunto explica para que serve",
+    "A Mina mostra quanto Ouro já juntou, e os textos ficaram maiores e mais claros"
   ]
 }
