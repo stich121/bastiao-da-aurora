@@ -1,13 +1,14 @@
 {
-  "versao": "1.17.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.17.0/BastiaoDaAurora-v1.17.0.apk",
-  "sha256": "d67db858631ddb5fcafe5898547a93cdc78c43cdd969682374641e8346f2663b",
-  "titulo": "Fogo Calmo",
+  "versao": "1.18.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.18.0/BastiaoDaAurora-v1.18.0.apk",
+  "sha256": "2a30a38f56e39f9872456bbd554340f55765a8a91c9bf5d10c776d0cba5a9af9",
+  "titulo": "Luz e Rastros",
   "novidades": [
-    "O Fosso de Chamas virou lava escura, com veios acesos que respiram devagar.",
-    "A lava só brilha forte onde um inimigo pisa, e a luz acompanha quem anda.",
-    "As explosões ficaram mais curtas e nítidas, com menos fumaça na frente.",
-    "O capim em chamas e o chão queimado brilham menos e esfriam mais cedo.",
-    "É só visual: o dano do Fosso e dos outros poderes continua igual."
+    "Os inimigos marcam o chão: pegadas na neve, na areia e na cinza, respingos na água e capim amassado",
+    "As sombras giram com o sol: compridas de manhã e à tarde, curtas ao meio-dia",
+    "Sombras de nuvens passam pelo mapa, e as poças refletem o céu, com estrelas à noite",
+    "Bandeiras ao vento nas torres e janelas que se acendem à noite",
+    "Os arqueiros comemoram quando um chefe cai",
+    "Uma luz sobe pelas torres quando você compra uma melhoria, na cor da categoria"
   ]
 }
