@@ -1,12 +1,13 @@
 {
-  "versao": "1.5.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.5.0/BastiaoDaAurora-v1.5.0.apk",
-  "sha256": "512aac45cfd2746b91b85ff44adb8b56fec09efcd143d9d1b1cec2aade51e7e6",
-  "titulo": "Ascensão",
+  "versao": "1.6.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.6.0/BastiaoDaAurora-v1.6.0.apk",
+  "sha256": "c6481055ee7b3bdf6cf1457397c6d72b853929ea48bb730f676e9e0885a2daf9",
+  "titulo": "Pântano Velado",
   "novidades": [
-    "Chegue à onda 80 do Mundo 4 para Ascender: recomece mais forte e ganhe Estrelas",
-    "A Constelação tem 23 estrelas para acender, e os bônus valem para sempre",
-    "Novas regras: quinto e sexto poderes, Cometa da Aurora, Forja que trabalha sozinha",
-    "Cartas, Guardiões, relíquias, pesquisas e mundos abertos ficam com você"
+    "Mundo 5: na névoa, os inimigos só aparecem de perto",
+    "Hidra do Lodo: três cabeças, três barras de vida, e elas renascem",
+    "Poder novo: Cavaleiros do Reino, que saem dos portões para lutar",
+    "O Xamã cura os outros e o Detonador explode na muralha",
+    "Quatro relíquias, uma bênção e música novas"
   ]
 }
