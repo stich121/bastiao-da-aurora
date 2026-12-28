@@ -1,14 +1,14 @@
 {
-  "versao": "1.13.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.13.0/BastiaoDaAurora-v1.13.0.apk",
-  "sha256": "52dc0680c97abcd5aa18a625f6511ba55cf3482d16a92911271a3d3e3c431581",
-  "titulo": "Caldeira de Magma",
+  "versao": "1.14.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.14.0/BastiaoDaAurora-v1.14.0.apk",
+  "sha256": "641c2ac6359e465525cb69712c51ee505071eb5d611cfedc02062b24c5d7a7c9",
+  "titulo": "Reino Vivo",
   "novidades": [
-    "Mundo 6, Caldeira de Magma: abre na onda 90 do Mundo 5 e tem música própria",
-    "Chão em brasa: quem pisa nele corre mais e sofre menos dano. Apague com gelo",
-    "Salamandra, que nada na brasa, e Forjador, que veste os vizinhos com casca de obsidiana",
-    "Titã de Magma: perto do fim, ferve e entra em erupção. Derrube-o depressa",
-    "Poder novo, Campo Temporal: câmera lenta, 40% a mais de dano e um eco quando o tempo volta",
-    "4 relíquias, 6 Provações, 3 páginas do Bestiário e uma conquista novas"
+    "O Bastião mostra os danos: as muralhas racham, as torres quebram e o cristal enfraquece. Com a vida de volta, tudo se refaz em ouro",
+    "Dia e noite: a luz muda ao longo das ondas, e as tochas se acendem ao entardecer",
+    "Clima próprio em cada mundo: chuva, esporos, tempestade de areia, nevasca, temporal e cinzas. É só visual, não muda a dificuldade",
+    "As construções do Reino crescem até duas vezes, conforme o que você faz em cada uma",
+    "Ferreiro na bigorna, fumaça nas chaminés e mais moradores quando o Reino cresce",
+    "Prefere sempre dia claro? Desligue \"Dia, noite e clima\" nas Configurações"
   ]
 }
