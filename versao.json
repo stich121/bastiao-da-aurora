@@ -1,14 +1,13 @@
 {
-  "versao": "1.16.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.16.0/BastiaoDaAurora-v1.16.0.apk",
-  "sha256": "1f26d031cf72572de34c5c7458996dfc256c53d5fd4745d8a8d292b96983fe42",
-  "titulo": "Terra Marcada",
+  "versao": "1.17.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.17.0/BastiaoDaAurora-v1.17.0.apk",
+  "sha256": "d67db858631ddb5fcafe5898547a93cdc78c43cdd969682374641e8346f2663b",
+  "titulo": "Fogo Calmo",
   "novidades": [
-    "O mapa reage aos poderes: meteoros abrem crateras e o capim em volta pega fogo.",
-    "A Nova de Gelo congela o chão e o capim, que depois derretem e deixam tudo molhado.",
-    "O Relâmpago deixa marcas em forma de raiz e corre pela água quando chove.",
-    "O Vórtice arranca o capim, as Minas abrem buracos e o Feixe risca o chão de brasa.",
-    "Cada mundo do seu jeito: a areia vira vidro, a neve derrete e a lava endurece.",
-    "Tudo volta a crescer em uns 20 segundos. É só visual: a dificuldade não muda."
+    "O Fosso de Chamas virou lava escura, com veios acesos que respiram devagar.",
+    "A lava só brilha forte onde um inimigo pisa, e a luz acompanha quem anda.",
+    "As explosões ficaram mais curtas e nítidas, com menos fumaça na frente.",
+    "O capim em chamas e o chão queimado brilham menos e esfriam mais cedo.",
+    "É só visual: o dano do Fosso e dos outros poderes continua igual."
   ]
 }
