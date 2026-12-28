@@ -1,13 +1,14 @@
 {
-  "versao": "1.12.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.12.0/BastiaoDaAurora-v1.12.0.apk",
-  "sha256": "6aaa44395fe6e9e177290937b969dff37b2f4d1aadfde0944243089453341136",
-  "titulo": "Cerco e Bestiário",
+  "versao": "1.13.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.13.0/BastiaoDaAurora-v1.13.0.apk",
+  "sha256": "52dc0680c97abcd5aa18a625f6511ba55cf3482d16a92911271a3d3e3c431581",
+  "titulo": "Caldeira de Magma",
   "novidades": [
-    "Cerco: no sábado e no domingo, cinco minutos de horda gigante valendo baús, Gemas e um visual",
-    "Bestiário, na Coleção: uma página por criatura, com o ponto fraco e bônus para sempre conforme as quedas",
-    "Pontos fracos: o elemento certo causa 25% mais dano",
-    "Passe do Bastião, no Quadro de Missões: 30 dias, 30 prêmios, tudo de graça",
-    "15 visuais para o Bastião: muralhas, flechas e efeitos. Troque em Bastião, Postos"
+    "Mundo 6, Caldeira de Magma: abre na onda 90 do Mundo 5 e tem música própria",
+    "Chão em brasa: quem pisa nele corre mais e sofre menos dano. Apague com gelo",
+    "Salamandra, que nada na brasa, e Forjador, que veste os vizinhos com casca de obsidiana",
+    "Titã de Magma: perto do fim, ferve e entra em erupção. Derrube-o depressa",
+    "Poder novo, Campo Temporal: câmera lenta, 40% a mais de dano e um eco quando o tempo volta",
+    "4 relíquias, 6 Provações, 3 páginas do Bestiário e uma conquista novas"
   ]
 }
