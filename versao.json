@@ -1,15 +1,13 @@
 {
-  "versao": "1.8.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.8.0/BastiaoDaAurora-v1.8.0.apk",
-  "sha256": "ad4416c08245b123bb6524cdf917ed02d81ed420fd879b436d82066343a420a8",
-  "titulo": "Aço e Sangue",
+  "versao": "1.9.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.9.0/BastiaoDaAurora-v1.9.0.apk",
+  "sha256": "556beb6f6e839c6fced2db19ca2491c8b5ff34a2749c627380f6ee1b59093d35",
+  "titulo": "Cinzas e Gelo",
   "novidades": [
-    "Atributos mais fortes: Dano de 5 em 5, Velocidade de 0,05 em 0,05, e a cada 10 níveis um salto",
-    "Sua Forja foi trocada pela nova tabela: menos níveis, cada um valendo mais. Nada enfraqueceu, e o Ouro que sobrou voltou para você",
-    "Flechas de verdade: saem dos arqueiros nas muralhas, fazem curva e cravam no alvo",
-    "Sangue, ossos e armaduras em pedaços na morte. Dá para desligar o sangue nas Configurações",
-    "Magias refeitas em 3D, e cada Guardião ganhou um golpe supremo com desenho próprio",
-    "Personagens e muralhas com relevo, iluminados pelo fogo, pelo gelo e pelos raios",
-    "Capim ao vento, água que corre, pedras e cristais no chão, e sons novos"
+    "Cada magia mata do seu jeito: o fogo incinera até virar cinza, o gelo congela e estilhaça, o raio carboniza",
+    "Os Orbes desfazem em luz, o Feixe vaporiza, o Vórtice engole, as Minas despedaçam e a espada dos Cavaleiros corta ao meio",
+    "Os vivos também reagem: corpo em brasa, pernas presas no gelo, tremor do choque e o puxão do Vórtice",
+    "Os chefes caem com um final próprio para cada elemento",
+    "Sons novos para cada tipo de morte"
   ]
 }
