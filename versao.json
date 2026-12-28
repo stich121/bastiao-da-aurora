@@ -1,14 +1,14 @@
 {
-  "versao": "1.14.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.14.0/BastiaoDaAurora-v1.14.0.apk",
-  "sha256": "641c2ac6359e465525cb69712c51ee505071eb5d611cfedc02062b24c5d7a7c9",
-  "titulo": "Reino Vivo",
+  "versao": "1.15.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.15.0/BastiaoDaAurora-v1.15.0.apk",
+  "sha256": "ef1126bd914fbfd5fe314c4a283976e90eae7a450e1fe5f272d268be4143fdce",
+  "titulo": "Mapa Aberto",
   "novidades": [
-    "O Bastião mostra os danos: as muralhas racham, as torres quebram e o cristal enfraquece. Com a vida de volta, tudo se refaz em ouro",
-    "Dia e noite: a luz muda ao longo das ondas, e as tochas se acendem ao entardecer",
-    "Clima próprio em cada mundo: chuva, esporos, tempestade de areia, nevasca, temporal e cinzas. É só visual, não muda a dificuldade",
-    "As construções do Reino crescem até duas vezes, conforme o que você faz em cada uma",
-    "Ferreiro na bigorna, fumaça nas chaminés e mais moradores quando o Reino cresce",
-    "Prefere sempre dia claro? Desligue \"Dia, noite e clima\" nas Configurações"
+    "Recolha as melhorias na batalha: toque na seta em cima do painel, e o mapa toma a tela. O botão Melhorias traz tudo de volta",
+    "Inimigos com contorno de luz. Elites têm a cor do seu dom, e chefes são vermelhos",
+    "Os números de dano se somam no mesmo lugar em vez de empilhar",
+    "Redomas mais discretas, que só brilham quando levam um golpe",
+    "Menos pedras e arbustos perto do Bastião, e mais paisagem em volta da arena",
+    "Corrigido: às vezes o jogo podia ficar parado na tela de abertura"
   ]
 }
