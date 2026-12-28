@@ -1,11 +1,12 @@
 {
-  "versao": "1.3.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.3.0/BastiaoDaAurora-v1.3.0.apk",
-  "sha256": "bd6301608170e45d4fda1347d221ee4f1d7813d9ce7137062487ef16b38e88cb",
-  "titulo": "Sempre em dia",
+  "versao": "1.4.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.4.0/BastiaoDaAurora-v1.4.0.apk",
+  "sha256": "7d79ee3f4396ac6f59d9912291256e7da475f10e28ad4cd37e23c2dea4f600d4",
+  "titulo": "A Vigília",
   "novidades": [
-    "No Wi-Fi, o jogo baixa as versões novas sozinho",
-    "A instalação acontece quando você sai, nunca no meio de uma batalha",
-    "Dá para desligar em Configurações, \"Atualizar sozinho\""
+    "O Bastião agora luta com o jogo fechado, por até 8 horas",
+    "Três conjuntos prontos: um toque troca cartas, poderes, Guardião, talentos e plano",
+    "\"Montar sozinho\" escolhe por você o melhor do que já tem",
+    "Refazer talentos ficou sempre grátis"
   ]
 }
