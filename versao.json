@@ -1,0 +1,10 @@
+{
+  "versao": "1.2.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.2.0/BastiaoDaAurora-v1.2.0.apk",
+  "titulo": "Corvo mensageiro",
+  "novidades": [
+    "O jogo avisa quando sai uma versão nova, com botão para baixar",
+    "Em Configurações, \"Procurar atualização\" consulta na hora",
+    "Sem internet, tudo continua funcionando igual"
+  ]
+}
