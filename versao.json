@@ -1,14 +1,13 @@
 {
-  "versao": "1.10.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.10.0/BastiaoDaAurora-v1.10.0.apk",
-  "sha256": "8e3d9a6c304c10e2def06fd07eea7f6168c14b847a0cd92a149d64bf132047fc",
-  "titulo": "Caça às Gemas",
+  "versao": "1.11.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.11.0/BastiaoDaAurora-v1.11.0.apk",
+  "sha256": "4770fa0a82213c85a585e8c83716fb21a071b1d174753c3612e976268d89e018",
+  "titulo": "Fusão de Poderes",
   "novidades": [
-    "Toque nas Gemas, no alto do Reino, para ver tudo o que ainda dá para ganhar",
-    "Caçada: os 20 primeiros chefes do dia na campanha dão 3 Gemas cada, mesmo em onda repetida, no automático ou na Vigília",
-    "Provações: 6 desafios por mundo, com regras próprias. São 30, e juntos pagam 1.200 Gemas",
-    "Mestre dos Elementos: toda semana, 5 metas de 30 Gemas para quem derruba com fogo, gelo, raio e outros",
-    "A Corrida de Chefes agora dá até 80 Gemas por dia, e o Desafio Diário paga também nas ondas 70 e 90",
-    "Completar as 5 missões do dia dá mais 40 Gemas, além do baú"
+    "Cada poder tem um par. Leve os dois, evolua o dano de cada um 10 vezes na batalha e eles se fundem",
+    "São 5 fusões: Buraco Ardente, Tempestade Glacial, Coroa Solar, Muralha em Chamas e Guarda Rúnica",
+    "Na batalha, a aba Poderes mostra quanto falta para fundir. No Bastião, cada poder mostra o seu par",
+    "\"Montar sozinho\" agora escolhe os poderes em pares",
+    "Cópia diária: o jogo guarda o seu progresso na pasta Documentos do celular, uma cópia por dia, as 7 mais novas"
   ]
 }
