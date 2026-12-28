@@ -1,7 +1,7 @@
 {
-  "versao": "1.19.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.19.0/BastiaoDaAurora-v1.19.0.apk",
-  "sha256": "90d286ed596dad2fd8085e4aa518f1fe7cc28ac457a30c9da1724d642424b73c",
+  "versao": "1.19.1",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.19.1/BastiaoDaAurora-v1.19.1.apk",
+  "sha256": "e42ce1eaa53ab6c860c17be125511f49e62e3c4c8d92c389455b08e840f2eeec",
   "titulo": "Reino Arejado",
   "novidades": [
     "O mapa do Reino ganhou mais espaço, e o nível do Bastião virou um selo ao lado do cristal",
