@@ -1,12 +1,12 @@
 {
-  "versao": "1.4.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.4.0/BastiaoDaAurora-v1.4.0.apk",
-  "sha256": "7d79ee3f4396ac6f59d9912291256e7da475f10e28ad4cd37e23c2dea4f600d4",
-  "titulo": "A Vigília",
+  "versao": "1.5.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.5.0/BastiaoDaAurora-v1.5.0.apk",
+  "sha256": "512aac45cfd2746b91b85ff44adb8b56fec09efcd143d9d1b1cec2aade51e7e6",
+  "titulo": "Ascensão",
   "novidades": [
-    "O Bastião agora luta com o jogo fechado, por até 8 horas",
-    "Três conjuntos prontos: um toque troca cartas, poderes, Guardião, talentos e plano",
-    "\"Montar sozinho\" escolhe por você o melhor do que já tem",
-    "Refazer talentos ficou sempre grátis"
+    "Chegue à onda 80 do Mundo 4 para Ascender: recomece mais forte e ganhe Estrelas",
+    "A Constelação tem 23 estrelas para acender, e os bônus valem para sempre",
+    "Novas regras: quinto e sexto poderes, Cometa da Aurora, Forja que trabalha sozinha",
+    "Cartas, Guardiões, relíquias, pesquisas e mundos abertos ficam com você"
   ]
 }
