@@ -1,14 +1,14 @@
 {
-  "versao": "1.15.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.15.0/BastiaoDaAurora-v1.15.0.apk",
-  "sha256": "ef1126bd914fbfd5fe314c4a283976e90eae7a450e1fe5f272d268be4143fdce",
-  "titulo": "Mapa Aberto",
+  "versao": "1.16.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.16.0/BastiaoDaAurora-v1.16.0.apk",
+  "sha256": "1f26d031cf72572de34c5c7458996dfc256c53d5fd4745d8a8d292b96983fe42",
+  "titulo": "Terra Marcada",
   "novidades": [
-    "Recolha as melhorias na batalha: toque na seta em cima do painel, e o mapa toma a tela. O botão Melhorias traz tudo de volta",
-    "Inimigos com contorno de luz. Elites têm a cor do seu dom, e chefes são vermelhos",
-    "Os números de dano se somam no mesmo lugar em vez de empilhar",
-    "Redomas mais discretas, que só brilham quando levam um golpe",
-    "Menos pedras e arbustos perto do Bastião, e mais paisagem em volta da arena",
-    "Corrigido: às vezes o jogo podia ficar parado na tela de abertura"
+    "O mapa reage aos poderes: meteoros abrem crateras e o capim em volta pega fogo.",
+    "A Nova de Gelo congela o chão e o capim, que depois derretem e deixam tudo molhado.",
+    "O Relâmpago deixa marcas em forma de raiz e corre pela água quando chove.",
+    "O Vórtice arranca o capim, as Minas abrem buracos e o Feixe risca o chão de brasa.",
+    "Cada mundo do seu jeito: a areia vira vidro, a neve derrete e a lava endurece.",
+    "Tudo volta a crescer em uns 20 segundos. É só visual: a dificuldade não muda."
   ]
 }
