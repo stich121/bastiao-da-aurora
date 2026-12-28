@@ -1,13 +1,14 @@
 {
-  "versao": "1.9.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.9.0/BastiaoDaAurora-v1.9.0.apk",
-  "sha256": "556beb6f6e839c6fced2db19ca2491c8b5ff34a2749c627380f6ee1b59093d35",
-  "titulo": "Cinzas e Gelo",
+  "versao": "1.10.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.10.0/BastiaoDaAurora-v1.10.0.apk",
+  "sha256": "8e3d9a6c304c10e2def06fd07eea7f6168c14b847a0cd92a149d64bf132047fc",
+  "titulo": "Caça às Gemas",
   "novidades": [
-    "Cada magia mata do seu jeito: o fogo incinera até virar cinza, o gelo congela e estilhaça, o raio carboniza",
-    "Os Orbes desfazem em luz, o Feixe vaporiza, o Vórtice engole, as Minas despedaçam e a espada dos Cavaleiros corta ao meio",
-    "Os vivos também reagem: corpo em brasa, pernas presas no gelo, tremor do choque e o puxão do Vórtice",
-    "Os chefes caem com um final próprio para cada elemento",
-    "Sons novos para cada tipo de morte"
+    "Toque nas Gemas, no alto do Reino, para ver tudo o que ainda dá para ganhar",
+    "Caçada: os 20 primeiros chefes do dia na campanha dão 3 Gemas cada, mesmo em onda repetida, no automático ou na Vigília",
+    "Provações: 6 desafios por mundo, com regras próprias. São 30, e juntos pagam 1.200 Gemas",
+    "Mestre dos Elementos: toda semana, 5 metas de 30 Gemas para quem derruba com fogo, gelo, raio e outros",
+    "A Corrida de Chefes agora dá até 80 Gemas por dia, e o Desafio Diário paga também nas ondas 70 e 90",
+    "Completar as 5 missões do dia dá mais 40 Gemas, além do baú"
   ]
 }
