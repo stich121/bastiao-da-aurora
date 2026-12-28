@@ -1,13 +1,15 @@
 {
-  "versao": "1.7.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.7.0/BastiaoDaAurora-v1.7.0.apk",
-  "sha256": "3ba8ff5327ac0648a130a56872c3398dec8b09c4bc02319cf7a2cbb15232dd5e",
-  "titulo": "Abismo Infinito",
+  "versao": "1.8.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.8.0/BastiaoDaAurora-v1.8.0.apk",
+  "sha256": "ad4416c08245b123bb6524cdf917ed02d81ed420fd879b436d82066343a420a8",
+  "titulo": "Aço e Sangue",
   "novidades": [
-    "Andares sem fim: a cada chefe, um pacto dá uma bênção e uma mutação que se acumulam",
-    "Uma regra nova por semana, com Gemas e Poeira Estelar a cada 10 andares",
-    "Três Guardiões: Selene, a Guardiã da Lua; Brakka, a Engenheira; Nox, o Caçador de Tesouros",
-    "Recordes no Abismo dão quatro relíquias e novas cores para o Bastião",
-    "Aldric e Lyra ficaram mais fortes"
+    "Atributos mais fortes: Dano de 5 em 5, Velocidade de 0,05 em 0,05, e a cada 10 níveis um salto",
+    "Sua Forja foi trocada pela nova tabela: menos níveis, cada um valendo mais. Nada enfraqueceu, e o Ouro que sobrou voltou para você",
+    "Flechas de verdade: saem dos arqueiros nas muralhas, fazem curva e cravam no alvo",
+    "Sangue, ossos e armaduras em pedaços na morte. Dá para desligar o sangue nas Configurações",
+    "Magias refeitas em 3D, e cada Guardião ganhou um golpe supremo com desenho próprio",
+    "Personagens e muralhas com relevo, iluminados pelo fogo, pelo gelo e pelos raios",
+    "Capim ao vento, água que corre, pedras e cristais no chão, e sons novos"
   ]
 }
