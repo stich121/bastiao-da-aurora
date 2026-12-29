@@ -1,13 +1,13 @@
 {
-  "versao": "1.21.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.21.0/BastiaoDaAurora-v1.21.0.apk",
-  "sha256": "bed2db22abb3f60b202cf6f4b663d445e864f7900903545d6309a1c9da5d39e8",
-  "titulo": "Arsenal",
+  "versao": "1.22.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.22.0/BastiaoDaAurora-v1.22.0.apk",
+  "sha256": "16bb100d293be02c9bccc443dbbd957bfb5883a06c35cfc6ad4958ada4399441",
+  "titulo": "Maestria",
   "novidades": [
-    "O Bastião troca de arma: Arco, Balista, Canhão e Cajado Arcano, cada um com o seu jeito de atirar",
-    "A Balista abre na onda 35 do Mundo 1, o Canhão na 40 do Mundo 2 e o Cajado na 40 do Mundo 3",
-    "Munição de Fogo, Gelo e Raio, para acertar o ponto fraco de cada criatura",
-    "A arma aparece nas muralhas, tem som próprio, e cada conjunto guarda a sua",
-    "As Minas Rúnicas agora surgem no caminho de quem vem, e o Fosso de Chamas ficou mais largo e mais quente"
+    "Caminhos: evoluído na batalha, cada poder escolhe uma de duas formas; são 24 (abre na onda 5 do Mundo 2)",
+    "Maestria: cada arma sobe de nível com as quedas que causa e melhora o tiro de todas",
+    "Nos níveis 4 e 8 de Maestria, a arma ganha outra aparência nas muralhas e no tiro",
+    "Poder novo no Mundo 6: Tornado, que corre em volta do Bastião e carrega quem encontra",
+    "Fusão nova: Campo Temporal e Tornado viram a Tempestade do Tempo"
   ]
 }
