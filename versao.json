@@ -1,14 +1,13 @@
 {
-  "versao": "1.19.1",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.19.1/BastiaoDaAurora-v1.19.1.apk",
-  "sha256": "e42ce1eaa53ab6c860c17be125511f49e62e3c4c8d92c389455b08e840f2eeec",
-  "titulo": "Reino Arejado",
+  "versao": "1.20.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.20.0/BastiaoDaAurora-v1.20.0.apk",
+  "sha256": "45a6bf6fa3d99656710b03a720a8793a888ec4fa520c04ff633b932c394013d0",
+  "titulo": "A Última Manhã",
   "novidades": [
-    "O mapa do Reino ganhou mais espaço, e o nível do Bastião virou um selo ao lado do cristal",
-    "Um objetivo por vez na tela: toque na faixa para ver todos",
-    "Avisos que dizem o que são: número para o que há a fazer, baú para prêmio pronto",
-    "A trilha de ondas mostra o próximo chefe e o que você vai liberar",
-    "O botão Auto acende quando está ligado, e cada conjunto explica para que serve",
-    "A Mina mostra quanto Ouro já juntou, e os textos ficaram maiores e mais claros"
+    "O jogo ganhou uma história: comece por \"A última manhã\", no alto do Bestiário",
+    "Cada criatura conta quem era antes do Eclipse e por que tem aquele ponto fraco",
+    "Toque no nome do mundo, no Reino, para ler a história daquela terra",
+    "Os seis Guardiões contam de onde vieram, e o Abismo Infinito, como se abriu",
+    "Cada relíquia que você já tem mostra de onde veio"
   ]
 }
