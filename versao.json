@@ -1,13 +1,13 @@
 {
-  "versao": "1.20.0",
-  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.20.0/BastiaoDaAurora-v1.20.0.apk",
-  "sha256": "45a6bf6fa3d99656710b03a720a8793a888ec4fa520c04ff633b932c394013d0",
-  "titulo": "A Última Manhã",
+  "versao": "1.21.0",
+  "apk": "https://github.com/stich121/bastiao-da-aurora/releases/download/v1.21.0/BastiaoDaAurora-v1.21.0.apk",
+  "sha256": "bed2db22abb3f60b202cf6f4b663d445e864f7900903545d6309a1c9da5d39e8",
+  "titulo": "Arsenal",
   "novidades": [
-    "O jogo ganhou uma história: comece por \"A última manhã\", no alto do Bestiário",
-    "Cada criatura conta quem era antes do Eclipse e por que tem aquele ponto fraco",
-    "Toque no nome do mundo, no Reino, para ler a história daquela terra",
-    "Os seis Guardiões contam de onde vieram, e o Abismo Infinito, como se abriu",
-    "Cada relíquia que você já tem mostra de onde veio"
+    "O Bastião troca de arma: Arco, Balista, Canhão e Cajado Arcano, cada um com o seu jeito de atirar",
+    "A Balista abre na onda 35 do Mundo 1, o Canhão na 40 do Mundo 2 e o Cajado na 40 do Mundo 3",
+    "Munição de Fogo, Gelo e Raio, para acertar o ponto fraco de cada criatura",
+    "A arma aparece nas muralhas, tem som próprio, e cada conjunto guarda a sua",
+    "As Minas Rúnicas agora surgem no caminho de quem vem, e o Fosso de Chamas ficou mais largo e mais quente"
   ]
 }
